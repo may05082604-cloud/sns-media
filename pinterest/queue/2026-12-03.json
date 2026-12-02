@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-03",
+ "pins": [
+  {
+   "time": "18:00",
+   "board": "買ってよかった便利グッズ",
+   "pin_title": "掃除グッズ・伸縮ハンディワイパーで床掃除が楽に",
+   "description": "クイックルワイパーのフロア用掃除道具は、ハンディサイズで手軽に扱える設計です。伸び縮みタイプの本体は、使用する場所に合わせて長さを調整でき、床の広い面でも隅々まで届きます。シンプルな構造で、拭き取り作業がスムーズに行える点が特徴です。#PR #Amazonアソシエイト #掃除 #便利グッズ #生活改善",
+   "link": "https://www.amazon.co.jp/dp/B01GTEF1W2?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-03/pin_20261203_1_B01GTEF1W2.png",
+   "asin": "B01GTEF1W2",
+   "provider": "groq"
+  },
+  {
+   "time": "19:00",
+   "board": "キッチン便利グッズ",
+   "pin_title": "キッチン便利　取っ手外せる9点鍋フライパンセットで調理自由度UP",
+   "description": "ティファールのオンライン限定商品、取っ手が外せる9点鍋・フライパンセットです。ガス火専用に設計され、取っ手を取り外せばオーブン調理が可能。耐久性のあるノンスティックコーティングでこびりつきにくく、食洗機でも洗えるのでお手入れも簡単です。カラーはフレーズグレーでキッチンに映えます。鍋やフライパンをはじめとした計9点が揃い、調理の幅が広がります。 #PR #Amazonアソシエイト #キッチン #調理器具 #ティファール",
+   "link": "https://www.amazon.co.jp/dp/B09Y1GCP6P?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-03/pin_20261203_2_B09Y1GCP6P.png",
+   "asin": "B09Y1GCP6P",
+   "provider": "groq"
+  },
+  {
+   "time": "20:00",
+   "board": "季節のおすすめアイテム",
+   "pin_title": "冬ブランケット｜柔らかく洗えるマイクロファイバー毛布",
+   "description": "Hansleepの冬用毛布は、シングルサイズ（140×200cm※メーカー公称値）のフランネル素材で、マイクロファイバーの柔らかい肌触りが特徴です。洗濯機で洗えるため、常に清潔に保てます。また、静電防止加工が施されており、季節を問わず快適に使用できます。 #PR #Amazonアソシエイト #冬ブランケット #洗える",
+   "link": "https://www.amazon.co.jp/dp/B089SJRZ42?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-03/pin_20261203_3_B089SJRZ42.png",
+   "asin": "B089SJRZ42",
+   "provider": "groq"
+  },
+  {
+   "time": "21:00",
+   "board": "節約になる家電・暮らし術",
+   "pin_title": "掃除機 軽量コードレスで楽々掃除",
+   "description": "Amazon.co.jp限定のShark（シャーク） スティッククリーナー LC156JGY1は、ルーセントグレーの洗練されたデザインと、わずか1.8kgの軽量ボディが特徴です。コードレスで自由に動かせる上に、EVOPOWER SYSTEM FIT+により吸引力を確保し、自動ゴミ収集ドックが付属しているため、使用後のゴミ捨てもスムーズです。日常の掃除を手軽に行いたい方に適したモデルです。 #PR #Amazonアソシエイト #掃除機 #コードレス #節約家電",
+   "link": "https://www.amazon.co.jp/dp/B0GP5LTYQ1?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-03/pin_20261203_4_B0GP5LTYQ1.png",
+   "asin": "B0GP5LTYQ1",
+   "provider": "groq"
+  }
+ ]
+}
