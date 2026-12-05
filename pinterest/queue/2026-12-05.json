@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-05",
+ "pins": [
+  {
+   "time": "18:00",
+   "board": "収納・片付けアイデア",
+   "pin_title": "収納アイデア 家具転倒防止伸縮棒",
+   "description": "アイリスオーヤマの家具転倒防止伸縮棒Lサイズは、耐圧220kg（※メーカー公称値）を誇り、業界トップクラスの強度を実証しています。公的機関による振動試験でも効果が確認され、天井や家具を傷つけずにしっかり固定できます。工具不要の設計で、ネジの持ち手が長く回しやすく、簡単に取り付けられます。使用前に天井と家具の間隔を正確に測り、適切なサイズをご確認ください。 #PR #Amazonアソシエイト #収納 #防災 #家具転倒防止",
+   "link": "https://www.amazon.co.jp/dp/B0DF77MTXB?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-05/pin_20261205_1_B0DF77MTXB.png",
+   "asin": "B0DF77MTXB",
+   "provider": "groq"
+  },
+  {
+   "time": "19:00",
+   "board": "買ってよかった便利グッズ",
+   "pin_title": "ディフューザー ホテルウッド 大容量 500ml 2個 ルームフレグランス",
+   "description": "ヘトラスのプレミアムディフューザー「Hotel Wood」は、高級ホテルロビーの落ち着いた雰囲気をイメージしたウッディ調の香りです。大容量500mlのボトルが2個入ったセットで、付属のリードスティック10本を使って香りの強さを調整できます。香りの持続期間の目安は約2～3か月です（※メーカー公称値）。お部屋のインテリアにも馴染むデザインです。 #PR #Amazonアソシエイト #ヘトラス #ディフューザー #ルームフレグランス",
+   "link": "https://www.amazon.co.jp/dp/B0C2FSPN4N?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-05/pin_20261205_2_B0C2FSPN4N.png",
+   "asin": "B0C2FSPN4N",
+   "provider": "gemini"
+  },
+  {
+   "time": "20:00",
+   "board": "節約になる家電・暮らし術",
+   "pin_title": "節約術・位置合わせストレスフリーなiPhone17フィルム",
+   "description": "本商品はiPhone 17（6.3インチ）対応のガラスフィルム2枚とレンズフィルム2枚をセットにした、国内メーカー日本旭硝子製の保護フィルムです。貼り付け時に位置調整が不要になるよう、専用設計の貼り付けガイド枠が同梱されています。ガイド枠を本体に装着し、フィルムを置くだけで自動的に正確な位置に合わせ、軽く押すだけで自然に吸着します。貼り付けは「ガイド枠装着→フィルム配置→軽く押す」の3ステップで完了し、初心者でもプロ並みの仕上がりが得られます。#PR #Amazonアソシエイト #iPhone17 #ガラスフィルム #節約術",
+   "link": "https://www.amazon.co.jp/dp/B0FNKF966P?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-05/pin_20261205_3_B0FNKF966P.png",
+   "asin": "B0FNKF966P",
+   "provider": "groq"
+  }
+ ]
+}
