@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-07",
+ "pins": [
+  {
+   "time": "18:00",
+   "board": "季節のおすすめアイテム",
+   "pin_title": "Fire TV Stick HD ストリーミングメディアプレイヤーで手軽に楽しむ",
+   "description": "Amazon Fire TV Stick HDは、手軽にストリーミングをはじめられるストリーミングメディアプレイヤーです。手軽にストリーミングをはじめたい方に向けた製品です。季節のおすすめアイテムとしてチェックしてみてください。 #PR #Amazonアソシエイト #FireTV #FireTVStick #ストリーミング #メディアプレイヤー",
+   "link": "https://www.amazon.co.jp/dp/B0G3YCRJKX?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-07/pin_20261207_1_B0G3YCRJKX.png",
+   "asin": "B0G3YCRJKX",
+   "provider": "gemini"
+  },
+  {
+   "time": "19:00",
+   "board": "節約になる家電・暮らし術",
+   "pin_title": "節約生活・長持ち単4電池で光熱費削減",
+   "description": "Amazonベーシックの単4形アルカリ乾電池は、1.5Vの標準電圧を提供し、20本セットでまとめ買いが可能です。保存期限は10年で、長期間の保管でも性能が維持されます。また、液漏れ防止設計により、機器へのトラブルを低減します。家庭のリモコンや玩具、非常灯など幅広い用途で使えるコストパフォーマンスの高い電池です。#PR #Amazonアソシエイト #節約 #乾電池 #長期保存",
+   "link": "https://www.amazon.co.jp/dp/B00NTCHCU2?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-07/pin_20261207_2_B00NTCHCU2.png",
+   "asin": "B00NTCHCU2",
+   "provider": "groq"
+  },
+  {
+   "time": "20:00",
+   "board": "収納・片付けアイデア",
+   "pin_title": "収納アイデア: 折りたたみ高圧洗浄機で手軽に掃除",
+   "description": "高圧洗浄機【2026 革新型・折りたたみ式】は、10MPaの強力噴射※メーカー公称値を備え、コードレスのUSB-C充電で使用できます。小型自吸式で水道接続不要、折りたたみバケツが付属し、収納も簡単です。5in1ノズルと残量表示で多用途に対応し、低騒音設計のため女性や高齢者、初心者でも扱いやすい軽量ハンディタイプです。#PR #Amazonアソシエイト #収納アイデア #高圧洗浄 #コードレス",
+   "link": "https://www.amazon.co.jp/dp/B0HLJYJ37N?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-07/pin_20261207_3_B0HLJYJ37N.png",
+   "asin": "B0HLJYJ37N",
+   "provider": "groq"
+  },
+  {
+   "time": "21:00",
+   "board": "買ってよかった便利グッズ",
+   "pin_title": "便利グッズ・コンパクト急速充電で外出も安心",
+   "description": "Anker Nano Power Bankは、ブラックカラーの5000mAh容量（※メーカー公称値）を持つ軽量・コンパクトなモバイルバッテリーです。USB‑C一体型コネクタで22.5W出力（※メーカー公称値）を実現し、PowerIQ技術により接続機器に最適な充電を提供します。iPhoneをはじめとしたUSB‑C対応デバイスに手軽に持ち運べるサイズで、外出先でも安心です。 #PR #Amazonアソシエイト #モバイルバッテリー #Anker #便利グッズ",
+   "link": "https://www.amazon.co.jp/dp/B0CCJFY2V4?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-07/pin_20261207_4_B0CCJFY2V4.png",
+   "asin": "B0CCJFY2V4",
+   "provider": "groq"
+  },
+  {
+   "time": "22:00",
+   "board": "買ってよかった便利グッズ",
+   "pin_title": "便利グッズ・ノイズキャンセルで快適リスニング",
+   "description": "Anker Soundcore Liberty 5（ミッドナイトブラック）は、完全ワイヤレスイヤホンです。ウルトラノイズキャンセリング機能で周囲の騒音を低減し、3DオーディオとDolby Auに対応した立体的なサウンドを楽しめます。シックなミッドナイトブラックカラーがスタイリッシュさを演出し、耳にフィットする形状で安定した装着感を提供します。コンパクトなデザインと長時間のバッテリーで、通勤や外出時も快適に使用できます。 #PR #Amazonアソシエイト #完全ワイヤレス #ノイズキャンセリング #3DAudio",
+   "link": "https://www.amazon.co.jp/dp/B0DRVB48LJ?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-07/pin_20261207_5_B0DRVB48LJ.png",
+   "asin": "B0DRVB48LJ",
+   "provider": "groq"
+  }
+ ]
+}
