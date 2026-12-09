@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-09",
+ "pins": [
+  {
+   "time": "18:00",
+   "board": "買ってよかった便利グッズ",
+   "pin_title": "ワイヤレスイヤホン AirPods Pro 3 空間オーディオ",
+   "description": "AppleのAirPods Pro 3は、アクティブノイズキャンセリングや空間オーディオサウンドに対応したBluetoothワイヤレスイヤホンです。心拍センサーや補聴機能、ライブ翻訳機能のほか、防塵性能と耐汗耐水性能を備えています。充電ケースはUSB-C充電とQi充電に対応し、「探す」機能も利用可能です。日々のリスニング環境を整えたい方に適したモデルです。 #PR #Amazonアソシエイト #AirPodsPro #ワイヤレスイヤホン #イヤホン",
+   "link": "https://www.amazon.co.jp/dp/B0FQFQDN6K?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-09/pin_20261209_1_B0FQFQDN6K.png",
+   "asin": "B0FQFQDN6K",
+   "provider": "gemini"
+  },
+  {
+   "time": "19:00",
+   "board": "節約になる家電・暮らし術",
+   "pin_title": "充電器・手のひらサイズで省スペース高速充電",
+   "description": "Anker Nano Charger (20W) ホワイトは、USB‑C/Type‑Cポートを1つ備え、USB‑PD対応で最大20W（※メーカー公称値）の出力が可能です。約45%小型化を実現し、手のひらに収まるサイズながらiPhoneをはじめとしたUSB‑PD対応デバイスを高速に充電できます。持ち運びにも便利な超コンパクト設計です。 #PR #Amazonアソシエイト #充電器 #省スペース #超コンパクト",
+   "link": "https://www.amazon.co.jp/dp/B099ZNTRL5?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-09/pin_20261209_2_B099ZNTRL5.png",
+   "asin": "B099ZNTRL5",
+   "provider": "groq"
+  },
+  {
+   "time": "20:00",
+   "board": "節約になる家電・暮らし術",
+   "pin_title": "モバイルバッテリー 一体型充電器 Anker 10000mAh 30W出力",
+   "description": "Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル) は、USB急速充電器、モバイルバッテリー、USB-Cケーブルが1つになった1台3役の製品です。最大30W出力に対応し、10000mAhのバッテリーと状況が分かるLEDディスプレイを搭載しています。※メーカー公称値 #PR #Amazonアソシエイト #Anker #モバイルバッテリー #便利グッズ #充電器",
+   "link": "https://www.amazon.co.jp/dp/B0CX4C1TVK?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-09/pin_20261209_3_B0CX4C1TVK.png",
+   "asin": "B0CX4C1TVK",
+   "provider": "gemini"
+  },
+  {
+   "time": "21:00",
+   "board": "買ってよかった便利グッズ",
+   "pin_title": "便利グッズ：4K映像で快適視聴",
+   "description": "Amazon Fire TV Stick 4Kは、4K解像度の高画質ストリーミングが可能なストリーミングメディアプレイヤーです。付属の新Fire TVリモコンで直感的に操作でき、HDMIポートに接続するだけで簡単に使用開始できます。Amazonプライムビデオはもちろん、主要な動画配信サービスや音楽アプリにも対応しており、幅広いコンテンツを一つのデバイスで楽しめます。Wi‑Fi接続で安定した通信を確保し、テレビ画面を大画面で活用したい方に適しています。#PR #Amazonアソシエイト #FireTV #4K動画 #ストリーミング",
+   "link": "https://www.amazon.co.jp/dp/B0GSHC4PWG?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-09/pin_20261209_4_B0GSHC4PWG.png",
+   "asin": "B0GSHC4PWG",
+   "provider": "groq"
+  },
+  {
+   "time": "22:00",
+   "board": "収納・片付けアイデア",
+   "pin_title": "iPhone17ケース MagSafe対応で衝撃や黄変に強い仕様",
+   "description": "ESRのiPhone 17用クリアケースです。PC背面とTPUバンパー、エアガードコーナーを採用し、3倍米軍MIL規格やSGS認証を取得した耐衝撃仕様となっています。MagSafeやQi2.2の25W高速充電、ワイヤレス充電に対応。第2世代の黄変防止技術やカメラボタンも備えています。※メーカー公称値 #PR #Amazonアソシエイト #iPhoneケース #スマホケース #MagSafe",
+   "link": "https://www.amazon.co.jp/dp/B0FCY74DSN?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-09/pin_20261209_5_B0FCY74DSN.png",
+   "asin": "B0FCY74DSN",
+   "provider": "gemini"
+  }
+ ]
+}
