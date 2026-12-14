@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-15",
+ "pins": [
+  {
+   "time": "18:00",
+   "board": "買ってよかった便利グッズ",
+   "pin_title": "急速充電器 2台同時充電 スマホ充電 Anker 20W ケーブル付属",
+   "description": "USB PD対応で最大20W出力が可能なAnkerの2ポート充電器です（※メーカー公称値）。USB-C単ポートでの利用はもちろん、幅広い機器の2台同時充電にも対応。1.5mのUSB-C＆USB-Cケーブルが付属し、ポケットに収まるサイズで旅行や出張の持ち運びにも便利です。独自の温度管理と保護システムを搭載しています。 #PR #Amazonアソシエイト #充電器 #Anker #便利グッズ #スマホ周辺機器",
+   "link": "https://www.amazon.co.jp/dp/B0CL8S8CS5?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-15/pin_20261215_1_B0CL8S8CS5.png",
+   "asin": "B0CL8S8CS5",
+   "provider": "gemini"
+  },
+  {
+   "time": "19:00",
+   "board": "買ってよかった便利グッズ",
+   "pin_title": "単3形アルカリ乾電池 東芝 20本パック ストック用",
+   "description": "東芝（TOSHIBA）のアルカリ乾電池「LR6L 20MP」です。規格は単3形で、1パックに20本入ったセットとなっています。リモコンや時計、おもちゃなど単3電池を使用する機器の予備や、日常的な買い置き用のストックとして適したパックです。 #PR #Amazonアソシエイト #乾電池 #単3電池 #東芝 #備蓄",
+   "link": "https://www.amazon.co.jp/dp/B007TFQ2QU?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-15/pin_20261215_2_B007TFQ2QU.png",
+   "asin": "B007TFQ2QU",
+   "provider": "gemini"
+  }
+ ]
+}
