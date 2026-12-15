@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-16",
+ "pins": [
+  {
+   "time": "18:00",
+   "board": "収納・片付けアイデア",
+   "pin_title": "すべらないハンガー 20本組 クローゼット収納 乾湿両用 型崩れ防止",
+   "description": "MIGABERのすべらないハンガー20本組。丈夫なステンレス鋼に滑り止めPVCコーティングが施されており、衣類の滑り落ちを防ぎます。耐荷重は約8kg※で、厚手のコートやセーターにも対応。両端のフックにはキャミソールやベルトなどの小物も掛けられます。濡れた洗濯物にも使える乾湿両用仕様です。※メーカー公称値 #PR #Amazonアソシエイト #クローゼット収納 #すべらないハンガー #収納アイデア",
+   "link": "https://www.amazon.co.jp/dp/B0BB5Q78X7?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-16/pin_20261216_1_B0BB5Q78X7.png",
+   "asin": "B0BB5Q78X7",
+   "provider": "gemini"
+  },
+  {
+   "time": "19:00",
+   "board": "買ってよかった便利グッズ",
+   "pin_title": "便利グッズ・少量で徹底消臭の洗濯液",
+   "description": "アタックZERO液体は衣類から洗濯槽まで幅広く使用でき、ドラム式洗濯機の少ない水量でも徹底的に消臭します。3倍濃縮（※メーカー公称値）で使用量は通常の1/3となり、少量で長く使えます。すすぎは1回で完了するため、手間を減らしながら清潔さを保ちます。容量は2300gで、長期間の使用が可能です。つめかえ用パッケージなので、エコにも配慮できます。 #PR #Amazonアソシエイト #洗濯 #消臭",
+   "link": "https://www.amazon.co.jp/dp/B0GM6R2W5Q?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-16/pin_20261216_2_B0GM6R2W5Q.png",
+   "asin": "B0GM6R2W5Q",
+   "provider": "groq"
+  },
+  {
+   "time": "20:00",
+   "board": "季節のおすすめアイテム",
+   "pin_title": "換気口フィルターでお手入れ簡単！ほこりや虫の侵入対策",
+   "description": "東洋アルミのアレルブロック通気口フィルターは、ほこりや虫の侵入を防止する抗アレル物質加工不織を使ったフィルターです。商品サイズは約21cm×約21cmで、内容量は4枚入。屋外・室内どちらにも貼ることができます。約2カ月を目処に取り換えてください。換気口の汚れを防ぎ、掃除を簡単にしたい方におすすめのアイテムです。 #PR #Amazonアソシエイト #換気口フィルター #花粉対策 #害虫対策 #掃除グッズ",
+   "link": "https://www.amazon.co.jp/dp/B0D86JW3B7?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-16/pin_20261216_3_B0D86JW3B7.png",
+   "asin": "B0D86JW3B7",
+   "provider": "gemini"
+  },
+  {
+   "time": "21:00",
+   "board": "節約になる家電・暮らし術",
+   "pin_title": "節約術・自動タイマーで電気代削減",
+   "description": "リーベックスのコンセントタイマー PT26Wは、約8×8×3.6cmのコンパクトサイズで本体重量は約120gです。ポリカーボネート製で耐久性があり、中国製です。入力はAC100V・50/60Hzで、裏側スイッチで周波数を切り替えられます。出力も同じAC100V・50/60Hz、消費電力は1W以下、抵抗負荷時は最大1500Wまで対応可能です。時計誤差は±10分（24時間）・タイマー誤差は±5分（15分単位）で、1動作から48動作（15分単位）を設定できます。※メーカー公称値 #PR #Amazonアソシエイト #節約 #タイマー #家電",
+   "link": "https://www.amazon.co.jp/dp/B0BGJY9MQX?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-16/pin_20261216_4_B0BGJY9MQX.png",
+   "asin": "B0BGJY9MQX",
+   "provider": "groq"
+  }
+ ]
+}
