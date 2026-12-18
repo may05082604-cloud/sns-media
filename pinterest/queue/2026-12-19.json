@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-19",
+ "pins": [
+  {
+   "time": "18:00",
+   "board": "収納・片付けアイデア",
+   "pin_title": "結束バンド 配線整理 屋内外用 インシュロック 100本入",
+   "description": "ヘラマンタイトンの結束バンド「インシュロック AB200-W 100本入」です。耐候グレードで屋内外で使用できます。主原料にはUL94V-2の66ナイロンを採用。常時使用温度範囲は-40℃〜+85℃、結束径は1.5〜50.0mmに対応し、ループ引張強度最小値は225N（22.94kgf）です。室内の配線収納や屋外周りの整理に役立ちます。※メーカー公称値 #PR #Amazonアソシエイト #結束バンド #配線整理 #インシュロック #収納アイデア",
+   "link": "https://www.amazon.co.jp/dp/B000THQ4ZO?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-19/pin_20261219_1_B000THQ4ZO.png",
+   "asin": "B000THQ4ZO",
+   "provider": "gemini"
+  },
+  {
+   "time": "19:00",
+   "board": "買ってよかった便利グッズ",
+   "pin_title": "電動ドライバー ベッセル 電ドラボールプラス ネジ締めを3モード切替で効率化",
+   "description": "ベッセル(VESSEL)の「電ドラボールプラス 220USB-P1」は、3つの回転・トルクモードを搭載した電動ボールグリップドライバーです。作業に合わせて低・中・高の切替ができ、手回し時の最大耐久トルクは12N・mに対応しています。USB Type-C充電式で充電時間は約60分、本体重量は170gです。ビット1本とUSBケーブルが付属した日本製の工具です。※メーカー公称値 #PR #Amazonアソシエイト #電動ドライバー #ベッセル #工具 #DIY",
+   "link": "https://www.amazon.co.jp/dp/B09V218NSD?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-19/pin_20261219_2_B09V218NSD.png",
+   "asin": "B09V218NSD",
+   "provider": "gemini"
+  },
+  {
+   "time": "20:00",
+   "board": "節約になる家電・暮らし術",
+   "pin_title": "節約術・狭い場所でも使える伸縮延長コード",
+   "description": "AKIRARIの延長コードは、1口のコンセントと2Pオスプラグを備え、ACアダプタやタップの電源延長に最適です。プラグは180°回転可能なスイングタイプで、狭いスペースでもケーブルが壁面や机上に干渉しません。二重被覆構造と耐熱難燃性ABS/PC樹脂、コンセント部のPBT樹脂カバーにより、熱やトラッキングに強く安全性が高いです。国内PSE認定（電気用品安全法適合）で、15A 1500W（※メーカー公称値）まで対応し、0.1m〜10mの長さを選べます。 #PR #Amazonアソシエイト #節約 #安全",
+   "link": "https://www.amazon.co.jp/dp/B0CTGCSLKR?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-19/pin_20261219_3_B0CTGCSLKR.png",
+   "asin": "B0CTGCSLKR",
+   "provider": "groq"
+  }
+ ]
+}
