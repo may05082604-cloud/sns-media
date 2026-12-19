@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-20",
+ "pins": [
+  {
+   "time": "18:00",
+   "board": "キッチン便利グッズ",
+   "pin_title": "キッチン便利　KAI T型ピーラーで錆びない皮むき",
+   "description": "貝印のKAI T型ピーラーは、オールステンレス製でサビにくく、長期間清潔に使用できます。斜め刃設計により野菜の皮むきがスムーズに行え、薄切りや芽取りにも対応。食洗機対応なので使用後の洗浄も簡単です。野菜の下ごしらえや調理の手間を減らす便利なキッチンツールです。 #PR #Amazonアソシエイト #キッチン便利グッズ #ステンレス #皮むき",
+   "link": "https://www.amazon.co.jp/dp/B0009WCIDQ?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-20/pin_20261220_1_B0009WCIDQ.png",
+   "asin": "B0009WCIDQ",
+   "provider": "groq"
+  },
+  {
+   "time": "19:00",
+   "board": "収納・片付けアイデア",
+   "pin_title": "お風呂掃除ブラシ マグネット収納で床洗い道具をすっきり片付ける",
+   "description": "アズマのスマート浴室床洗い本体とスペア2個のセットです。磁石が付いており、浴室壁面に貼り付けて浮かせるマグネット収納が可能です。ブラシにはナイロンとポリエステル、スポンジにはポリウレタン素材を使用しています。スペアが2個付属しているため取り替えて使えます。床掃除ブラシの置き場所に配慮した設計です。 #PR #Amazonアソシエイト #お風呂掃除 #マグネット収納 #バスルーム収納",
+   "link": "https://www.amazon.co.jp/dp/B0F654B7SJ?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-20/pin_20261220_2_B0F654B7SJ.png",
+   "asin": "B0F654B7SJ",
+   "provider": "gemini"
+  },
+  {
+   "time": "20:00",
+   "board": "節約になる家電・暮らし術",
+   "pin_title": "ソフランアロマリッチ ジュリエット メガジャンボ2000mlの詰め替え柔軟剤",
+   "description": "ソフランアロマリッチ ジュリエットのスイートフローラルアロマの香りが楽しめる、詰め替えメガジャンボ2000mlの大容量柔軟剤です。原産国は日本。バニラやスイートアンバーの甘美な香りに月下香やミュゲのフローラルを加えた、甘くロマンティックで奥深い香りが特徴です。部屋干し時や着用中に汗をかいたときなど、どんなときも自然なアロマが生まれ続き、注ぐときから脱ぐときまで好きな香りが変わらず続きます。家族みんなでたっぷり使える大容量サイズをお探しの方におすすめです。 #ソフランアロマリッチ #柔軟剤 #詰め替え #PR #Amazonアソシエイト",
+   "link": "https://www.amazon.co.jp/dp/B0BY8NJHK9?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-20/pin_20261220_3_B0BY8NJHK9.png",
+   "asin": "B0BY8NJHK9",
+   "provider": "gemini"
+  }
+ ]
+}
