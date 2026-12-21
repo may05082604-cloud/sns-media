@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22",
+ "pins": [
+  {
+   "time": "18:00",
+   "board": "季節のおすすめアイテム",
+   "pin_title": "インテリア・遮光カーテンで快適な暮らし",
+   "description": "クモリ(Kumori) カーテンは1級遮光（遮光度99.99%※メーカー公称値）を実現し、光漏れを徹底的に防ぎます。形状記憶加工により開閉後もシワなく平らに保ち、洗濯も可能です。遮熱・防寒・防音に加えて節電効果が期待でき、季節のおすすめアイテムとして省エネな暮らしをサポートします。ライトグレーのシックな色合いで幅100cm×丈178cmのサイズは2枚セット、アジャスター付きフックで簡単取り付けが可能です。 #PR #Amazonアソシエイト #遮光カーテン #省エネ #インテリア",
+   "link": "https://www.amazon.co.jp/dp/B0DR131T73?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-22/pin_20261222_1_B0DR131T73.png",
+   "asin": "B0DR131T73",
+   "provider": "groq"
+  },
+  {
+   "time": "19:00",
+   "board": "収納・片付けアイデア",
+   "pin_title": "洗濯洗剤のおすすめ！大容量のアリエール部屋干し＆スポーツ詰め替え",
+   "description": "アリエール 液体【大容量】1930g 部屋干し＆スポーツ 洗濯洗剤 詰め替え【Amazon.co.jp限定】のご紹介です。たっぷり使える大容量サイズで、毎日の洗濯をしっかりサポートします。部屋干しやスポーツ時の衣類に対応した液体洗剤です。収納場所やストック用としても便利な大容量タイプをぜひチェックしてみてください。 #PR #Amazonアソシエイト #アリエール #洗濯洗剤 #部屋干し",
+   "link": "https://www.amazon.co.jp/dp/B0GWPYMH5H?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-22/pin_20261222_2_B0GWPYMH5H.png",
+   "asin": "B0GWPYMH5H",
+   "provider": "gemini"
+  },
+  {
+   "time": "20:00",
+   "board": "キッチン便利グッズ",
+   "pin_title": "換気扇のお掃除を簡単に！東洋アルミのホコリとりフィルター大容量18枚入",
+   "description": "東洋アルミのホコリとりフィルター（約15cm×15cm、18枚入）は大容量の換気扇用フィルターです。トイレやお風呂の換気扇に貼るだけで、面倒なお掃除を簡単にします。フィルたんのデザインが施された使いやすいサイズ感です。汚れを防止して換気扇のお手入れの手間を軽減します。 #PR #Amazonアソシエイト #換気扇フィルター #お掃除グッズ #東洋アルミ",
+   "link": "https://www.amazon.co.jp/dp/B0DWZWJ272?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-22/pin_20261222_3_B0DWZWJ272.png",
+   "asin": "B0DWZWJ272",
+   "provider": "gemini"
+  },
+  {
+   "time": "21:00",
+   "board": "季節のおすすめアイテム",
+   "pin_title": "高耐久ラッカースプレー ツヤ消し黒 超速乾タイプ",
+   "description": "アサヒペンの高耐久ラッカースプレー300ml、ツヤ消し黒です。超速乾性に優れ、耐紫外線や耐酸性雨を備えています。ガス抜きキャップ付きで使い勝手も考慮された日本製の商品です。季節のおすすめアイテムとしてDIYや補修に活用できます。 #PR #Amazonアソシエイト #アサヒペン #ラッカースプレー #DIY",
+   "link": "https://www.amazon.co.jp/dp/B003970HCW?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-22/pin_20261222_4_B003970HCW.png",
+   "asin": "B003970HCW",
+   "provider": "gemini"
+  },
+  {
+   "time": "22:00",
+   "board": "収納・片付けアイデア",
+   "pin_title": "害獣対策・収納に便利！高儀ブック型強力粘着ねずみとりシート10枚入",
+   "description": "高儀 ブック型 強力粘着 ねずみとりシート 完全防水タイプ 10枚入。水・油・湿気に強い、台紙が反り返らない仕様で通年使用できます。プロ仕様の粘着剤を全面波状塗布し、捕らえたら逃がしません。スリット機能により形を変えて設置可能です。 #PR #Amazonアソシエイト #ねずみとり #害獣対策 #収納アイデア",
+   "link": "https://www.amazon.co.jp/dp/B00G8PRO9G?tag=bentian277-22",
+   "image_url": "https://raw.githubusercontent.com/may05082604-cloud/sns-media/main/pinterest/2026-12-22/pin_20261222_5_B00G8PRO9G.png",
+   "asin": "B00G8PRO9G",
+   "provider": "gemini"
+  }
+ ]
+}
